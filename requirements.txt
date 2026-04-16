@@ -1,4 +1,5 @@
 pennylane>=0.30.0
+pennylane-lightning>=0.33.1
 torch>=2.0.0
 gymnasium[box2d]>=0.28.1
 matplotlib>=3.7.1
